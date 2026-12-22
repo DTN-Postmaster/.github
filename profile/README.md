@@ -26,6 +26,7 @@ It is modular, security-hardened DTN ecosystem implementing **BPv7 (RFC 9171)** 
 | [`dtnpm`](https://github.com/DTN-Postmaster/dtnpm) | Main Software (`dtnpm`), CLI utilities (`dtnsend`, `dtnprint`, `dtnping`, `dtnquery`, `dtnbib`, `dtnfiles`, …), and deployment profiles |
 | [`dtnpm-core`](https://github.com/DTN-Postmaster/dtnpm-core) | Shared configuration, SQLite storage, contact coordinator, leaky-bucket pacing, BPSec keystore, and `BpaClient` |
 | [`dtnpm-web-core`](https://github.com/DTN-Postmaster/dtnpm-web-core) | Axum WebUI server, `WebModule` plugin trait, RBAC/PBAC, and Preact PWA shell |
+| [`dtnpm-cscl`](https://github.com/DTN-Postmaster/dtnpm-cscl) | Shared CSCL-02 (`draft-f4jxq-dtn-cscl-02`) COBS framing, CRC-16 codec, and async `CsclSession` engine |
 
 ### Convergence Layer Adapters (CLAs)
 | Repository | Description |
@@ -33,6 +34,7 @@ It is modular, security-hardened DTN ecosystem implementing **BPv7 (RFC 9171)** 
 | [`dtnpm-cla-ltp-kiss`](https://github.com/DTN-Postmaster/dtnpm-cla-ltp-kiss) | Licklider Transmission Protocol (LTP, RFC 5326 / RFC 7122) engine & UDP/KISS CLA |
 | [`dtnpm-cla-hqfbp-kiss`](https://github.com/DTN-Postmaster/dtnpm-cla-hqfbp-kiss) | HQFBP with FEC over KISS TCP / Serial / UDP CLA |
 | [`dtnpm-cla-mercury-arq`](https://github.com/DTN-Postmaster/dtnpm-cla-mercury-arq) | Mercury HF Connected ARQ CLA |
+| [`dtnpm-cla-cscl-bluetooth`](https://github.com/DTN-Postmaster/dtnpm-cla-cscl-bluetooth) | Bluetooth RFCOMM/SPP CSCL-02 CLA (BlueZ / `DTN-Android-Messenger`) |
 
 ### Web-based Applications or Modules
 | Repository | Description |
@@ -60,7 +62,7 @@ It is modular, security-hardened DTN ecosystem implementing **BPv7 (RFC 9171)** 
 
 ## Deployment Profiles (`dtnpm`)
 
-- **`desktop`** *(default)*: Full all-in-one station (`node`, WebUI, LTP/HQFBP/Mercury CLAs, Chat/Files/SenML/Rego modules)
+- **`desktop`** *(default)*: Full all-in-one station (`node`, WebUI, LTP/HQFBP/Mercury/Bluetooth CLAs, Chat/Files/SenML/Rego modules)
 - **`node-headless`**: Headless RF/TCPCL router node with gRPC control plane
 - **`webui-remote`**: Remote operator console connecting to a BPA over gRPC
 
