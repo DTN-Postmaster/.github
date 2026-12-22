@@ -35,6 +35,7 @@ It is modular, security-hardened DTN ecosystem implementing **BPv7 (RFC 9171)** 
 | [`dtnpm-cla-hqfbp-kiss`](https://github.com/DTN-Postmaster/dtnpm-cla-hqfbp-kiss) | HQFBP with FEC over KISS TCP / Serial / UDP CLA |
 | [`dtnpm-cla-mercury-arq`](https://github.com/DTN-Postmaster/dtnpm-cla-mercury-arq) | Mercury HF Connected ARQ CLA |
 | [`dtnpm-cla-cscl-bluetooth`](https://github.com/DTN-Postmaster/dtnpm-cla-cscl-bluetooth) | Bluetooth RFCOMM/SPP CSCL-02 CLA (BlueZ / `DTN-Android-Messenger`) |
+| [`dtnpm-cla-aprs-kiss`](https://github.com/DTN-Postmaster/dtnpm-cla-aprs-kiss) | APRS/AX.25 over Direwolf KISS TCP CLA (bidirectional `/chat` & SenML ingress with Rego policy) |
 
 ### Web-based Applications or Modules
 | Repository | Description |
@@ -62,8 +63,8 @@ It is modular, security-hardened DTN ecosystem implementing **BPv7 (RFC 9171)** 
 
 ## Deployment Profiles (`dtnpm`)
 
-- **`desktop`** *(default)*: Full all-in-one station (`node`, WebUI, LTP/HQFBP/Mercury/Bluetooth CLAs, Chat/Files/SenML/Rego modules)
-- **`node-headless`**: Headless RF/TCPCL router node with gRPC control plane
+- **`desktop`** *(default)*: Full all-in-one station (`node`, WebUI, LTP/HQFBP/Mercury/Bluetooth/APRS CLAs, Chat/Files/SenML/Rego modules)
+- **`node-headless`**: Headless RF/TCPCL router node with gRPC control plane (LTP/HQFBP/Mercury/APRS CLAs)
 - **`webui-remote`**: Remote operator console connecting to a BPA over gRPC
 
 ---
